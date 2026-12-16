@@ -26,10 +26,28 @@
 
     <!-- Health -->
     <string name="feature_health_title">Health</string>
-    <string name="feature_health_setup_title">Set up your health profile</string>
-    <string name="feature_health_setup_description">Add your basic information to start tracking your health.</string>
-    <string name="feature_health_setup_your_current_weight">Your current weight</string>
-    <string name="feature_health_setup_your_current_height">Your current height</string>
+    <string name="feature_health_setup_title">Health Setup</string>
+    <string name="feature_health_setup_about_you">About you</string>
+    <string name="feature_health_setup_about_you_description">Tell us a little about yourself.</string>
+    <string name="feature_health_setup_gender">Gender</string>
+    <string name="feature_health_setup_gender_female">Female</string>
+    <string name="feature_health_setup_gender_male">Male</string>
+    <string name="feature_health_setup_birth_year">Birth year</string>
+    <string name="feature_health_setup_year">Year</string>
+    <string name="feature_health_setup_body_information">Body information</string>
+    <string name="feature_health_setup_body_information_description">Enter your current weight and height.</string>
+    <string name="feature_health_setup_body_information_weight">Weight</string>
+    <string name="feature_health_setup_body_information_height">Height</string>
+    <string name="feature_health_setup_body_information_kg">kg</string>
+    <string name="feature_health_setup_body_information_cm">cm</string>
+    <string name="feature_health_setup_body_measurements">Body Measurements</string>
+    <string name="feature_health_setup_body_measurement_description">These measurements help track changes in your body.</string>
+    <string name="feature_health_setup_body_measurement_chest">Chest</string>
+    <string name="feature_health_setup_body_measurement_waist">Waist</string>
+    <string name="feature_health_setup_body_measurement_hip">Hip</string>
+    <string name="feature_health_setup_body_measurement_upper_arm">Upper arm</string>
+    <string name="feature_health_setup_body_measurement_thigh">Thigh</string>
+
     <string name="feature_health_setup_bmi_preview">Your BMI preview</string>
     <string name="feature_health_setup_bmi_underweight">Underweight</string>
     <string name="feature_health_setup_bmi_normal">Normal</string>
@@ -37,18 +55,6 @@
     <string name="feature_health_setup_bmi_Obesity">Obesity</string>
     <string name="feature_health_setup_bmi_description">Based on your current weight and height.</string>
     <string name="feature_health_setup_complete_button">Complete Setup</string>
-    <string name="feature_health_setup_next_button">Next</string>
-
-    <string name="feature_health_body_measurement_title">Body Measurements</string>
-    <string name="feature_health_body_measurement_description">Weight, height and body measurements</string>
-    <string name="feature_health_body_measurement_kg">kg</string>
-    <string name="feature_health_body_measurement_cm">cm</string>
-    <string name="feature_health_body_measurement_empty">You don\'t have any body measurements yet, but you can start here:</string>
-
-    <string name="feature_health_add_body_measurement_title">Add Body Measurements</string>
-    <string name="feature_health_add_body_measurements_description">Record your body measurements to track your progress over time.</string>
-    <string name="feature_health_add_body_measurements_date">Measurement date</string>
-    <string name="feature_health_add_body_measurements_save_button">Save Measurements</string>
 
     <string name="feature_health_weight_goal_title">Weight Goal</string>
     <string name="feature_health_weight_goal_description">Set your target weight</string>

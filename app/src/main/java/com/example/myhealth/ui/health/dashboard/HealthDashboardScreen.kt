@@ -100,7 +100,7 @@ private fun BodyMeasurementSection(
                     horizontalArrangement = Arrangement.SpaceBetween,
                 ) {
                     Text(
-                        text = stringResource(id = R.string.feature_health_body_measurement_title),
+                        text = stringResource(id = R.string.feature_health_setup_body_measurements),
                         style = MaterialTheme.typography.titleLarge,
                         color = MaterialTheme.colorScheme.onPrimaryContainer,
                     )
@@ -121,7 +121,7 @@ private fun BodyMeasurementSection(
                     if (weight.current != null) {
                         ValueWithUnit(
                             text = weight.current.toString(),
-                            unit = stringResource(R.string.feature_health_body_measurement_kg),
+                            unit = stringResource(R.string.feature_health_setup_body_information_kg),
                         )
                         Text(
                             modifier = Modifier.padding(horizontal = 16.dp),
@@ -134,7 +134,7 @@ private fun BodyMeasurementSection(
                     if (height.current != null) {
                         ValueWithUnit(
                             text = height.current.toString(),
-                            unit = stringResource(R.string.feature_health_body_measurement_cm),
+                            unit = stringResource(R.string.feature_health_setup_body_information_cm),
                         )
                     }
                 }
@@ -142,7 +142,7 @@ private fun BodyMeasurementSection(
                 Column {
                     Text(
                         modifier = Modifier.padding(bottom = 16.dp),
-                        text = stringResource(id = R.string.feature_health_body_measurement_empty)
+                        text = stringResource(id = R.string.feature_groceries_empty_description)
                     )
                     MHLeadingButton(
                         onClick = {},
@@ -157,7 +157,7 @@ private fun BodyMeasurementSection(
                         )
                         Spacer(Modifier.width(8.dp))
                         Text(
-                            text = stringResource(id = R.string.feature_health_add_body_measurement_title),
+                            text = stringResource(id = R.string.feature_health_setup_body_measurements),
                             fontWeight = FontWeight.Bold,
                         )
                     }
