@@ -12,13 +12,11 @@ import androidx.compose.ui.text.input.KeyboardType
 fun MeasurementInput(
     value: String,
     onValueChange: (String) -> Unit,
-    label: String,
     unit: String,
 ) {
     OutlinedTextField(
         value = value,
         onValueChange = onValueChange,
-        label = { Text(text = label) },
         trailingIcon = {
             Text(text = unit,)
         },

@@ -2,7 +2,7 @@ package com.example.myhealth.ui.health.setup
 
 import androidx.lifecycle.ViewModel
 import com.example.myhealth.core.common.result.toFormattedBmi
-import com.example.myhealth.core.model.HealthSetupStep
+import com.example.myhealth.core.model.Gender
 import dagger.hilt.android.lifecycle.HiltViewModel
 import jakarta.inject.Inject
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -51,11 +51,14 @@ class HealthSetupViewModel @Inject constructor() : ViewModel() {
     }
 }
 data class HealthSetupUiState(
-    val currentStep: HealthSetupStep = HealthSetupStep.BASIC_INFORMATION,
+    val gender: Gender = Gender.FEMALE,
+    val birthYear: String = "",
     val weight: String = "",
     val height: String = "",
     val yourBmi: String = "0.0",
     val chest: String = "",
     val waist: String = "",
     val hip: String = "",
+    val upperArm: String = "",
+    val thigh: String = "",
 )
